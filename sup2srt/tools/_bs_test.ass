@@ -1,0 +1,19 @@
+﻿[Script Info]
+Title: bs test
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: BS1,Arial,60,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00C8C8C8,0,0,0,0,100,100,0,0,1,2,0,5,0,0,0,1
+Style: BS3,Arial,60,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00C8C8C8,0,0,0,0,100,100,0,0,3,2,0,5,0,0,0,1
+Style: BS4,Arial,60,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00C8C8C8,0,0,0,0,100,100,0,0,4,2,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.00,0:00:09.00,BS1,,0,0,0,,{\an5\pos(500,250)}BOX TEST BORDERSTYLE 1
+Dialogue: 0,0:00:01.00,0:00:09.00,BS3,,0,0,0,,{\an5\pos(500,540)}BOX TEST BORDERSTYLE 3
+Dialogue: 0,0:00:01.00,0:00:09.00,BS4,,0,0,0,,{\an5\pos(500,830)}BOX TEST BORDERSTYLE 4

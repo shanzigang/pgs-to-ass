@@ -1,0 +1,23 @@
+# 虚拟环境与构建产物（体积过大/可再生，不入库）
+sup2srt/.venv/
+sup2srt/dist/
+sup2srt/build/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 第三方参考代码（不入库）
+sup2srt/tools/_ref/
+
+# 日志与临时调试产物
+*.log
+sup2srt/build_log*.txt
+sup2srt/tools/_temp*.ass
+sup2srt/tools/_*.png
+sup2srt/out/
+
+# 系统文件
+Thumbs.db
+desktop.ini

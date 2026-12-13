@@ -1,0 +1,65 @@
+﻿.venv\Scripts\python.exe : Creating model: ('PP-OCRv5_mobile_det', 'C:\\Users\\user\\Documents\\Strata\\Workspace\\sup2
+srt\\models\\PP-OCRv5_mobile_det', None)
+At line:1 char:182
++ ... NG="utf-8"; .venv\Scripts\python.exe tools\ocr_strategies.py 2>&1 | O ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Creating model:...ile_det', None):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+INFO: Could not find files for the given pattern(s).
+C:\Users\user\Documents\Strata\Workspace\sup2srt\.venv\Lib\site-packages\paddle\utils\cpp_extension\extension_utils.py:
+718: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download 
+and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I1211 14:45:25.367093 12448 onednn_context.cc:81] oneDNN v3.6.2
+Creating model: ('korean_PP-OCRv5_mobile_rec', 'C:\\Users\\user\\Documents\\Strata\\Workspace\\sup2srt\\models\\korean_
+PP-OCRv5_mobile_rec', None)
+==========================================================================================
+### t=399.36s  515x61
+  [A 项目现状] score=0.59 | —
+  [B alpha@白] score=0.00 | 
+  [C alpha@黑] score=0.00 | 
+  [D 项目+2x] score=0.54 | —
+  [E alpha白+2x] score=0.00 | 
+  [det诊断-现状] 1框 高[]
+==========================================================================================
+### t=1212.13s  1037x61
+  [A 项目现状] score=1.00 | 300050
+  [B alpha@白] score=1.00 | 300050
+  [C alpha@黑] score=1.00 | 300050
+  [D 项目+2x] score=1.00 | 300050
+  [E alpha白+2x] score=0.99 | 300050
+  [det诊断-现状] 1框 高[]
+==========================================================================================
+### t=2405.03s  185x60
+  [A 项目现状] score=0.00 | 
+  [B alpha@白] score=0.00 | 
+  [C alpha@黑] score=0.00 | 
+  [D 项目+2x] score=0.00 | 
+  [E alpha白+2x] score=0.00 | 
+  [det诊断-现状] 无框
+==========================================================================================
+### t=3614.28s  554x327
+  [A 项目现状] score=0.79 | 16 / 472-/
+  [B alpha@白] score=0.63 | 1지163 / 4Z1 비E / 472-1
+  [C alpha@黑] score=0.71 | 163 / 4Z1 테 / 472-1
+  [D 项目+2x] score=0.83 | 16 / 472-/
+  [E alpha白+2x] score=0.65 | 1지6 / 비 버트 아 / 472-1
+  [det诊断-现状] 2框 高[]
+==========================================================================================
+### t=5402.23s  1063x61
+  [A 项目现状] score=0.00 | 
+  [B alpha@白] score=0.00 | 
+  [C alpha@黑] score=0.00 | 
+  [D 项目+2x] score=0.00 | 
+  [E alpha白+2x] score=0.00 | 
+  [det诊断-现状] 无框
+==========================================================================================
+### t=6999.20s  514x406
+  [A 项目现状] score=1.00 | +HK / 02-549-7443 / 010-8820-3841 / ibacho@hksb.co.kr
+  [B alpha@白] score=0.99 | +HK / 02-549-7443 / 010-8820-3841 / ibacho@hksb.co.kr
+  [C alpha@黑] score=0.98 | +HK / 02-549-7443 / .010-8820-3841 / ibacho@hksb.co.kr
+  [D 项目+2x] score=1.00 | HK / 02-549-7443 / 010-8820-3841 / ibacho@hksb.co.kr
+  [E alpha白+2x] score=1.00 | HK / 02-549-7443 / 010-8820-3841 / ibacho@hksb.co.kr
+  [det诊断-现状] 4框 高[]

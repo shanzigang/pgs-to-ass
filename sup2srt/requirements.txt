@@ -1,0 +1,20 @@
+# sup2srt 运行/构建依赖 (Windows x64, CPU)
+# 注意: paddlepaddle 必须固定 3.2.2 —— 3.3.x 在纯 CPU 推理时
+#       会触发 oneDNN/PIR 崩溃 (ConvertPirAttribute2RuntimeAttribute), 且无环境变量可绕过。
+paddlepaddle==3.2.2
+paddleocr==3.8.0
+paddlex==3.8.0
+pillow>=10.0
+tkinterdnd2>=0.4   # GUI 文件拖拽支持 (Windows)
+numpy<2.4
+opencv-contrib-python>=4.8
+pyinstaller>=6.0
+# paddlex[ocr] 运行时依赖 (paddlex 创建 OCR pipeline 时会校验)
+beautifulsoup4>=4.12
+einops>=0.7
+ftfy>=6.1
+Jinja2>=3.1
+pyclipper>=1.3
+shapely>=2.0
+pypdfium2>=4.20
+python-bidi>=0.4

@@ -1,0 +1,45 @@
+﻿.venv\Scripts\python.exe : Creating model: ('PP-OCRv5_mobile_det', 'C:\\Users\\user\\Documents\\Strata\\Workspace\\sup2
+srt\\models\\PP-OCRv5_mobile_det', None)
+At line:1 char:182
++ ... NG="utf-8"; .venv\Scripts\python.exe tools\survey_content.py 2>&1 | O ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Creating model:...ile_det', None):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+INFO: Could not find files for the given pattern(s).
+C:\Users\user\Documents\Strata\Workspace\sup2srt\.venv\Lib\site-packages\paddle\utils\cpp_extension\extension_utils.py:
+718: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download 
+and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I1211 14:47:45.951717  9320 onednn_context.cc:81] oneDNN v3.6.2
+Creating model: ('korean_PP-OCRv5_mobile_rec', 'C:\\Users\\user\\Documents\\Strata\\Workspace\\sup2srt\\models\\korean_
+PP-OCRv5_mobile_rec', None)
+遍历全文件...
+ds 总数=2676  时长=8140s  平均间隔=3.04s
+非空 ds=1963  间隔: mean=3.45s std=18.08 min=0.00 max=455.54
+间隔分布(秒:次数): 0:1172  1:254  2:183  3:86  4:59  5:24  6:29  7:13  8:9  9:13  10:8  11:9  15:7  16:8  17:6
+对象总数=2177
+尺寸Top10 (宽x高,50px桶): 150x50:293  300x400:205  950x150:109  500x50:106  500x400:94  200x100:81  300x0:71  350x0:69  200x50:69  100x50:66
+
+==========================================================================================
+系统采样 OCR (每~500s):
+  t=   10.7s 134x94@(4,75) 分片=1 索引=33 score=0.88 | 딸
+  t=  534.4s 58x60@(3,165) 分片=1 索引=73 score=0.00 | (无文字)
+  t= 1046.2s 308x61@(3,40) 分片=1 索引=86 score=0.00 | (无文字)
+  t= 1539.6s 141x455@(0,4) 分片=1 索引=112 score=0.00 | (无文字)
+  t= 2073.7s 248x61@(3,70) 分片=1 索引=81 score=0.52 | —
+  t= 2511.1s 58x58@(3,165) 分片=1 索引=72 score=0.00 | (无文字)
+  t= 3354.2s 437x61@(2,230) 分片=1 索引=80 score=0.00 | (无文字)
+  t= 3571.3s 749x61@(2,74) 分片=1 索引=86 score=0.00 | (无文字)
+  t= 4014.0s 578x61@(2,159) 分片=1 索引=83 score=0.00 | (无文字)
+  t= 4518.4s 266x106@(0,2) 分片=1 索引=46 score=0.00 | (无文字)
+  t= 5027.2s 245x88@(0,0) 分片=1 索引=72 score=0.00 | (无文字)
+  t= 5511.4s 316x232@(0,0) 分片=1 索引=60 score=0.62 | --
+  t= 6240.7s 497x60@(2,201) 分片=1 索引=83 score=0.00 | (无文字)
+  t= 6547.0s 184x61@(3,100) 分片=1 索引=77 score=0.00 | (无文字)
+  t= 7011.8s 683x61@(2,108) 分片=1 索引=82 score=0.00 | (无文字)
+  t= 7536.9s 311x61@(3,37) 分片=1 索引=82 score=0.00 | (无文字)
+  t= 8124.7s 191x63@(3,97) 分片=1 索引=8 score=0.00 | (无文字)
+
+采样 17 个, 含韩文: 1, 无文字: 14
